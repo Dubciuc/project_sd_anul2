@@ -25,7 +25,7 @@ model = None
 if os.path.exists(MODEL_PATH):
     try:
         model = load_model('best_accident_risk_model')
-    except Exception as e:
+    except Exception as e: 
         print(f"Eroare la încărcarea modelului PyCaret: {e}")
 else:
     print(f"Modelul PyCaret nu a fost găsit la {MODEL_PATH}")
